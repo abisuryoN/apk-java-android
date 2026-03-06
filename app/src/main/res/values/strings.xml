@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Absensi Digital</string>
+
+    <string name="judul_aplikasi">Sistem Absensi Kantor</string>
+    <string name="nama_user">Nama Karyawan</string>
+
+    <string name="absen_masuk">Absen Masuk</string>
+    <string name="absen_pulang">Absen Pulang</string>
+    <string name="riwayat_absen">Riwayat Absen</string>
+
+    <string-array name="bulan_array">
+        <item>Januari</item>
+        <item>Februari</item>
+        <item>Maret</item>
+        <item>April</item>
+        <item>Mei</item>
+        <item>Juni</item>
+        <item>Juli</item>
+        <item>Agustus</item>
+        <item>September</item>
+        <item>Oktober</item>
+        <item>November</item>
+        <item>Desember</item>
+    </string-array>
+
+    <string-array name="cabang_array">
+        <item>Jakarta (Pusat)</item>
+        <item>Bandung</item>
+        <item>Surabaya</item>
+        <item>Yogyakarta</item>
+    </string-array>
+</resources>
